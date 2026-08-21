@@ -1,0 +1,6 @@
+{
+  "name": "YasirKart",
+  "description": "Modern Indian e-commerce platform with multi-category shopping, cart, wishlist, checkout, order tracking, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
